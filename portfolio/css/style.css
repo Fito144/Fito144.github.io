@@ -1,0 +1,1032 @@
+/* 1. Variables */
+
+:root {
+  --color-fondo: #f8fafc;
+  --color-texto: #1e293b;
+  --color-primario: #1d4ed8;
+  --color-primario-hover: #1e40af;
+  --color-acento: #0f766e;
+  --color-superficie: #ffffff;
+  --color-error: #b91c1c;
+  --color-borde: #64748b;
+  --color-boton-texto: #ffffff;
+  --color-fila: #f1f5f9;
+  --color-sombra: rgba(15, 23, 42, 0.12);
+
+  --fuente: "Roboto", Arial, sans-serif;
+  --radio: 0.5rem;
+  --espacio: 1rem;
+}
+
+
+/* 2. Base y punto de partida */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: light dark;
+  scroll-padding-top: 15rem;
+}
+
+body {
+  margin: 0;
+  font-family: var(--fuente);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-texto);
+  background: var(--color-fondo);
+  overflow-wrap: anywhere;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+
+/* Escala tipográfica */
+
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-block: 0 var(--espacio);
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-block: 0 var(--espacio);
+}
+
+h3 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.4;
+  margin-block: 0 var(--espacio);
+}
+
+p {
+  font-size: 1rem;
+  max-width: 65ch;
+  margin-block: 0 var(--espacio);
+}
+
+small,
+figcaption {
+  font-size: 0.875rem;
+}
+
+strong {
+  font-weight: 700;
+}
+
+figure {
+  margin: 0;
+}
+
+figcaption {
+  margin-top: 0.5rem;
+}
+
+ul,
+ol {
+  padding-inline-start: 1.5rem;
+}
+
+li + li {
+  margin-top: 0.25rem;
+}
+
+
+/* Enlaces */
+
+a {
+  color: var(--color-primario);
+}
+
+a:hover {
+  color: var(--color-primario-hover);
+  text-decoration: underline;
+}
+
+
+/* Foco visible */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
+iframe:focus-visible,
+main:focus-visible {
+  outline: 3px solid var(--color-acento);
+  outline-offset: 3px;
+}
+
+
+/* 3. Maquetación */
+
+
+/* Contenedor general */
+
+.contenedor {
+  width: 100%;
+  max-width: 76rem;
+  margin-inline: auto;
+  padding-inline: var(--espacio);
+}
+
+main.contenedor {
+  padding-block: 2rem;
+}
+
+main > section,
+main > .catalogo {
+  margin-bottom: 2rem;
+}
+
+
+/* Cabecera */
+
+.cabecera {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--color-superficie);
+  border-bottom: 1px solid var(--color-borde);
+  box-shadow: 0 2px 6px var(--color-sombra);
+}
+
+.cabecera-interior {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--espacio);
+  padding-block: 0.75rem;
+}
+
+
+/* Identidad visual */
+
+.identidad {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.identidad img {
+  width: 3rem;
+  flex-shrink: 0;
+}
+
+.identidad h1 {
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.identidad p {
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+.pagina-inicio .identidad h1 {
+  font-size: clamp(1.5rem, 1.1rem + 1.8vw, 2.4rem);
+}
+
+
+/* Menú principal */
+
+.menu-principal ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-principal li {
+  margin: 0;
+}
+
+.menu-principal a {
+  display: block;
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radio);
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.menu-principal a:hover {
+  background: var(--color-fila);
+  text-decoration: underline;
+}
+
+.menu-principal a[aria-current="page"] {
+  background: var(--color-primario);
+  color: var(--color-boton-texto);
+}
+
+.menu-principal a[aria-current="page"]:hover {
+  background: var(--color-primario-hover);
+  color: var(--color-boton-texto);
+}
+
+
+/* Secciones generales */
+
+.bloque {
+  padding: var(--espacio);
+  background: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  box-shadow: 0 4px 12px var(--color-sombra);
+  min-width: 0;
+}
+
+.bloque > :last-child {
+  margin-bottom: 0;
+}
+
+
+/* Índice de categorías */
+
+.indice-categorias {
+  margin-bottom: 2rem;
+}
+
+.indice-categorias ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.indice-categorias li {
+  margin: 0;
+}
+
+.indice-categorias a {
+  display: block;
+  padding: 0.5rem 0.75rem;
+  background: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  text-decoration: none;
+}
+
+.indice-categorias a:hover {
+  background: var(--color-fila);
+  text-decoration: underline;
+}
+
+
+/* Rejilla de proyectos */
+
+.catalogo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
+}
+
+.proyectos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: var(--espacio);
+  min-width: 0;
+}
+
+.proyectos > h2 {
+  grid-column: 1 / -1;
+  margin-bottom: 0;
+}
+
+.destacado {
+  grid-column: 1 / -1;
+}
+
+
+/* Página de contacto */
+
+.pagina-contacto {
+  max-width: 55rem;
+}
+
+
+/* Página sobre mí con Grid Areas */
+
+.pagina-sobre-mi {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    "titulo"
+    "trayectoria"
+    "tiempo"
+    "multimedia"
+    "preguntas"
+    "nivel";
+  gap: var(--espacio);
+}
+
+.pagina-sobre-mi > h1 {
+  grid-area: titulo;
+  margin-bottom: 0;
+}
+
+.pagina-sobre-mi > section {
+  margin-bottom: 0;
+}
+
+.trayectoria {
+  grid-area: trayectoria;
+}
+
+.linea-tiempo {
+  grid-area: tiempo;
+}
+
+.multimedia {
+  grid-area: multimedia;
+}
+
+.preguntas-frecuentes {
+  grid-area: preguntas;
+}
+
+.nivel-tecnologias {
+  grid-area: nivel;
+}
+
+
+/* Pie de página */
+
+.pie {
+  background: var(--color-superficie);
+  border-top: 1px solid var(--color-borde);
+  padding-block: 1.5rem;
+}
+
+.pie-interior {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--espacio);
+}
+
+.pie-interior > * {
+  min-width: 0;
+}
+
+.pie p {
+  margin-bottom: 0;
+}
+
+.pie address {
+  font-style: normal;
+}
+
+
+/* 4. Componentes */
+
+
+/* Enlace para saltar al contenido */
+
+.saltar-contenido {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 20;
+  transform: translateY(-200%);
+  padding: 0.75rem var(--espacio);
+  background: var(--color-primario);
+  color: var(--color-boton-texto);
+  border-radius: var(--radio);
+  text-decoration: none;
+}
+
+.saltar-contenido:focus-visible {
+  transform: translateY(0);
+}
+
+.saltar-contenido:hover {
+  background: var(--color-primario-hover);
+  color: var(--color-boton-texto);
+}
+
+
+/* Selectores de atributo y pseudoelemento */
+
+a[href^="https://"] {
+  font-weight: 500;
+}
+
+a[href^="https://"]::after {
+  content: " ↗";
+}
+
+
+/* Botones */
+
+.btn {
+  display: inline-block;
+  max-width: 100%;
+  padding: 0.75rem var(--espacio);
+  background: var(--color-primario);
+  color: var(--color-boton-texto);
+  border: 1px solid var(--color-primario);
+  border-radius: var(--radio);
+  font: inherit;
+  font-weight: 500;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--color-primario-hover);
+  color: var(--color-boton-texto);
+  border-color: var(--color-primario-hover);
+  text-decoration: none;
+}
+
+.btn-secundario {
+  background: var(--color-superficie);
+  color: var(--color-primario);
+}
+
+.btn-secundario:hover {
+  background: var(--color-fila);
+  color: var(--color-primario-hover);
+}
+
+
+/* Avatar */
+
+.avatar {
+  margin-top: var(--espacio);
+  text-align: center;
+}
+
+.avatar img {
+  width: 12rem;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid var(--color-acento);
+  margin-inline: auto;
+}
+
+
+/* Habilidades */
+
+.habilidades dl {
+  margin: 0;
+}
+
+.habilidades dt {
+  font-weight: 700;
+  color: var(--color-primario);
+  margin-top: var(--espacio);
+}
+
+.habilidades dd {
+  margin-inline-start: 0;
+  margin-bottom: var(--espacio);
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.habilidades dd:last-child {
+  border-bottom: 0;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+
+/* Tarjetas de proyectos */
+
+.tarjeta-proyecto {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio);
+  min-width: 0;
+  padding: var(--espacio);
+  background: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  box-shadow: 0 4px 12px var(--color-sombra);
+}
+
+.tarjeta-proyecto:hover {
+  border-color: var(--color-primario);
+  box-shadow: 0 6px 18px var(--color-sombra);
+}
+
+.tarjeta-proyecto > h3 {
+  color: var(--color-primario);
+  margin-bottom: 0;
+}
+
+.tarjeta-proyecto img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radio);
+}
+
+.tarjeta-proyecto p {
+  margin-bottom: 0;
+}
+
+.tarjeta-proyecto > .btn,
+.tarjeta-proyecto .enlace-proyecto {
+  margin-top: auto;
+}
+
+
+/* Proyecto destacado */
+
+.tarjeta-proyecto.destacado {
+  border: 2px solid var(--color-primario);
+}
+
+.destacado figure {
+  width: 100%;
+  max-width: 26rem;
+}
+
+
+/* Etiquetas de tecnologías */
+
+.tecnologias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tecnologias li {
+  padding: 0.25rem 0.75rem;
+  background: var(--color-fila);
+  color: var(--color-texto);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+
+/* Insignias */
+
+.tarjeta-proyecto.en-curso {
+  padding-top: 3rem;
+}
+
+.estado-proyecto {
+  height: 0;
+}
+
+.insignia {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  padding: 0.25rem 0.75rem;
+  background: var(--color-acento);
+  color: var(--color-boton-texto);
+  border-radius: var(--radio);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+
+/* Tablas */
+
+table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+caption {
+  font-weight: 700;
+  text-align: left;
+  padding-bottom: 0.75rem;
+}
+
+th,
+td {
+  padding: 0.5rem;
+  border: 1px solid var(--color-borde);
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+thead {
+  background: var(--color-primario);
+  color: var(--color-boton-texto);
+}
+
+tbody tr:nth-child(even) {
+  background: var(--color-fila);
+}
+
+tfoot {
+  background: var(--color-fila);
+  font-weight: 500;
+}
+
+
+/* Disponibilidad */
+
+.disponibilidad {
+  margin-bottom: 2rem;
+}
+
+.disponibilidad h2 {
+  color: var(--color-acento);
+}
+
+
+/* Citas */
+
+blockquote {
+  margin-inline: 0;
+  padding: var(--espacio);
+  border-inline-start: 4px solid var(--color-acento);
+  background: var(--color-fila);
+  font-style: italic;
+}
+
+
+/* Línea de tiempo */
+
+.linea-tiempo ol {
+  margin: 0;
+  padding-inline-start: 1.5rem;
+  border-inline-start: 3px solid var(--color-primario);
+}
+
+.linea-tiempo li {
+  padding: 0.5rem 0;
+  margin-bottom: 0.75rem;
+}
+
+.linea-tiempo li:last-child {
+  margin-bottom: 0;
+}
+
+.linea-tiempo li::marker {
+  color: var(--color-primario);
+  font-weight: 700;
+}
+
+.linea-tiempo time {
+  display: block;
+  color: var(--color-primario);
+  font-weight: 700;
+}
+
+
+/* Vídeo responsive */
+
+.multimedia iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: var(--radio);
+}
+
+
+/* Preguntas frecuentes */
+
+.preguntas-frecuentes details {
+  background: var(--color-fondo);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.preguntas-frecuentes details[open] {
+  border-color: var(--color-primario);
+}
+
+.preguntas-frecuentes summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.preguntas-frecuentes summary:hover {
+  color: var(--color-primario);
+}
+
+.preguntas-frecuentes details[open] > summary {
+  color: var(--color-primario);
+  margin-bottom: 0.75rem;
+}
+
+.preguntas-frecuentes details p {
+  margin: 0;
+}
+
+
+/* Niveles de tecnologías */
+
+.nivel-tecnologias label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.nivel-tecnologias meter {
+  display: block;
+  width: 100%;
+  max-width: 30rem;
+  height: 1.5rem;
+  accent-color: var(--color-primario);
+}
+
+
+/* Formulario */
+
+.formulario {
+  display: grid;
+  gap: var(--espacio);
+}
+
+.formulario fieldset {
+  min-width: 0;
+  padding: var(--espacio);
+  margin: 0;
+  background: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+}
+
+.formulario legend {
+  color: var(--color-primario);
+  font-weight: 700;
+  padding-inline: 0.5rem;
+}
+
+.formulario p {
+  max-width: 100%;
+}
+
+.formulario label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.formulario label + input {
+  margin-top: 0.25rem;
+}
+
+
+/* Campos del formulario */
+
+.formulario input:not([type="checkbox"]):not([type="radio"]),
+.formulario select,
+.formulario textarea {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  padding: 0.75rem;
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  font: inherit;
+  background: var(--color-superficie);
+  color: var(--color-texto);
+}
+
+.formulario textarea {
+  resize: vertical;
+}
+
+.formulario input[type="checkbox"],
+.formulario input[type="radio"] {
+  accent-color: var(--color-primario);
+  margin-inline-end: 0.5rem;
+}
+
+.formulario input[type="checkbox"] + label,
+.formulario input[type="radio"] + label {
+  display: inline;
+}
+
+
+/* Campos obligatorios */
+
+.formulario input[required]:not([type="checkbox"]):not([type="radio"]),
+.formulario select[required],
+.formulario textarea[required] {
+  border-inline-start: 3px solid var(--color-primario);
+}
+
+
+/* Hover en los campos */
+
+.formulario input:hover,
+.formulario select:hover,
+.formulario textarea:hover {
+  outline: 2px solid var(--color-primario);
+}
+
+
+/* Campos incorrectos */
+
+.formulario input:user-invalid,
+.formulario select:user-invalid,
+.formulario textarea:user-invalid {
+  border-color: var(--color-error);
+  outline: 2px solid var(--color-error);
+}
+
+
+/* Foco de los campos */
+
+.formulario input:focus-visible,
+.formulario select:focus-visible,
+.formulario textarea:focus-visible {
+  outline: 3px solid var(--color-acento);
+  outline-offset: 3px;
+}
+
+.formulario small {
+  display: block;
+  margin-top: 0.5rem;
+}
+
+
+/* Botones del formulario */
+
+.acciones-formulario {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espacio);
+}
+
+
+/* 5. Responsive y preferencias */
+
+
+/* Primer breakpoint: 768 px */
+
+@media (min-width: 48rem) {
+  html {
+    scroll-padding-top: 10rem;
+  }
+
+  .cabecera-interior {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .menu-principal a {
+    font-size: 1rem;
+  }
+
+  .bloque {
+    padding: 1.5rem;
+  }
+
+  .presentacion {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.4fr);
+    gap: var(--espacio);
+    align-items: center;
+  }
+
+  .presentacion > h2,
+  .presentacion > p {
+    grid-column: 1;
+    margin-bottom: 0;
+  }
+
+  .presentacion .avatar {
+    grid-column: 2;
+    grid-row: 1 / 4;
+    margin-top: 0;
+  }
+
+  .pagina-sobre-mi {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+      "titulo titulo"
+      "trayectoria tiempo"
+      "multimedia preguntas"
+      "nivel nivel";
+  }
+
+  table {
+    font-size: 1rem;
+  }
+
+  th,
+  td {
+    padding: 0.75rem;
+  }
+}
+
+
+/* Segundo breakpoint: 1024 px */
+
+@media (min-width: 64rem) {
+  html {
+    scroll-padding-top: 8rem;
+  }
+
+  .cabecera-interior {
+    padding-block: var(--espacio);
+  }
+
+  .identidad img {
+    width: 4rem;
+  }
+
+  .catalogo {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: var(--espacio);
+    row-gap: 2rem;
+  }
+
+  .categoria-web {
+    grid-column: span 2;
+  }
+
+  .categoria-programacion {
+    grid-column: span 1;
+  }
+
+  .categoria-universidad {
+    grid-column: 1 / -1;
+  }
+
+  .bloque {
+    padding: 2rem;
+  }
+}
+
+
+/* Preferencia de movimiento reducido */
+
+@media (prefers-reduced-motion: no-preference) {
+  .btn {
+    transition: background-color 200ms, color 200ms, border-color 200ms;
+  }
+
+  .tarjeta-proyecto {
+    transition: box-shadow 200ms, border-color 200ms;
+  }
+
+  .menu-principal a {
+    transition: background-color 200ms, color 200ms;
+  }
+}
+
+
+/* Modo oscuro */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-fondo: #0f172a;
+    --color-texto: #e2e8f0;
+    --color-primario: #93c5fd;
+    --color-primario-hover: #bfdbfe;
+    --color-acento: #5eead4;
+    --color-superficie: #1e293b;
+    --color-error: #fca5a5;
+    --color-borde: #94a3b8;
+    --color-boton-texto: #0f172a;
+    --color-fila: #27354a;
+    --color-sombra: rgba(0, 0, 0, 0.35);
+  }
+}

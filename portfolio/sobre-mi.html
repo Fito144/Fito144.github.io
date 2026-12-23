@@ -1,48 +1,57 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Sobre mí | Juan Pellicer</title>
-    <meta name="description" content="Conoce la trayectoria de Juan Pellicer, sus proyectos, intereses y habilidades en desarrollo web y programación a través de su portfolio personal.">
+  <title>Sobre mí | Juan Pellicer</title>
+  <meta name="description" content="Conoce la trayectoria de Juan Pellicer, sus proyectos, intereses y habilidades en desarrollo web y programación a través de su portfolio personal.">
 
-    <link rel="canonical" href="https://Fito144.github.io/sobre-mi.html">
+  <link rel="canonical" href="https://Fito144.github.io/sobre-mi.html">
 
-    <meta property="og:title" content="Sobre mí | Juan Pellicer">
-    <meta property="og:description" content="Descubre la trayectoria, los intereses y las habilidades de Juan Pellicer en desarrollo web y programación.">
-    <meta property="og:image" content="https://Fito144.github.io/img/og-image.jpg">
-    <meta property="og:url" content="https://Fito144.github.io/sobre-mi.html">
+  <meta property="og:title" content="Sobre mí | Juan Pellicer">
+  <meta property="og:description" content="Descubre la trayectoria, los intereses y las habilidades de Juan Pellicer en desarrollo web y programación.">
+  <meta property="og:image" content="https://Fito144.github.io/img/og-image.jpg">
+  <meta property="og:url" content="https://Fito144.github.io/sobre-mi.html">
 
-    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon.png">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-  <a href="#contenido">Saltar al contenido</a>
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
 
-  <header>
-    <h1>Mi portfolio</h1>
+  <header class="cabecera">
+    <div class="contenedor cabecera-interior">
 
-    <nav aria-label="Navegación principal">
-      <ul>
-        <li><a href="index.html">Inicio</a></li>
-        <li><a href="proyectos.html">Proyectos</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
-        <li><a href="sobre-mi.html">Sobre mí</a></li>
-      </ul>
-    </nav>
+      <div class="identidad">
+        <img src="img/logo.svg" alt="" width="64" height="64">
+        <h1>Mi portfolio</h1>
+      </div>
+
+      <nav class="menu-principal" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="proyectos.html">Proyectos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="sobre-mi.html" aria-current="page">Sobre mí</a></li>
+        </ul>
+      </nav>
+
+    </div>
   </header>
 
-  <main id="contenido" tabindex="-1">
+  <main class="contenedor pagina-sobre-mi" id="contenido" tabindex="-1">
 
     <h1>Sobre mí</h1>
 
-    <section id="trayectoria">
+    <section id="trayectoria" class="bloque trayectoria">
       <h2>Mi trayectoria</h2>
 
       <p>
@@ -69,7 +78,7 @@
       </p>
     </section>
 
-    <section id="linea-tiempo">
+    <section id="linea-tiempo" class="bloque linea-tiempo">
       <h2>Mi línea de tiempo</h2>
 
       <ol>
@@ -100,7 +109,7 @@
       </ol>
     </section>
 
-    <section id="multimedia">
+    <section id="multimedia" class="bloque multimedia">
       <h2>Multimedia</h2>
 
       <p>
@@ -113,13 +122,14 @@
         height="315"
         src="https://www.youtube-nocookie.com/embed/WrEl7djH190"
         title="Vídeo sobre desarrollo web"
+        loading="lazy"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
         allowfullscreen>
       </iframe>
     </section>
 
-    <section id="preguntas-frecuentes">
+    <section id="preguntas-frecuentes" class="bloque preguntas-frecuentes">
       <h2>Preguntas frecuentes</h2>
 
       <details open>
@@ -163,7 +173,7 @@
       </details>
     </section>
 
-    <section id="nivel">
+    <section id="nivel" class="bloque nivel-tecnologias">
       <h2>Mi nivel en tecnologías</h2>
 
       <p>
@@ -195,21 +205,29 @@
 
   </main>
 
-  <footer>
-    <p>
-      Contacto:
-      <a href="mailto:juanpelgar@gmail.com">juanpelgar@gmail.com
-      </a>
-    </p>
+  <footer class="pie">
+    <div class="contenedor pie-interior">
 
-    <p>
-      <a href="https://github.com/Fito144" target="_blank" rel="noopener">
-        Mi perfil de GitHub
-      </a>
-    </p>
+      <div>
+        <p>
+          Contacto:
+          <a href="mailto:juanpelgar@gmail.com">juanpelgar@gmail.com</a>
+        </p>
 
-    <p>&copy; 2026 Mi portfolio. Todos los derechos reservados.</p>
+        <p>
+          <a href="https://github.com/Fito144" target="_blank" rel="noopener">
+            Mi perfil de GitHub
+          </a>
+        </p>
+      </div>
+
+      <p>&copy; 2026 Mi portfolio. Todos los derechos reservados.</p>
+
+    </div>
   </footer>
+
+</body>
+</html>
 
 </body>
 </html>

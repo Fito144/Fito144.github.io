@@ -1,203 +1,215 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Inicio | Juan Pellicer</title>
-    <meta name="description" content="Portfolio de Juan Pellicer: conoce mi trayectoria, proyectos, habilidades y formas de contacto. Descubre mis trabajos y mi evolución profesional.">
+  <title>Inicio | Juan Pellicer</title>
+  <meta name="description" content="Portfolio de Juan Pellicer: conoce mi trayectoria, proyectos, habilidades y formas de contacto. Descubre mis trabajos y mi evolución profesional.">
 
-    <link rel="canonical" href="https://Fito144.github.io/">
+  <link rel="canonical" href="https://Fito144.github.io/">
 
-    <meta property="og:title" content="Inicio | Juan Pellicer">
-    <meta property="og:description" content="Conoce mi portfolio, mi trayectoria, mis proyectos y mis habilidades.">
-    <meta property="og:image" content="https://Fito144.github.io/img/og-image.jpg">
-    <meta property="og:url" content="https://Fito144.github.io/">
+  <meta property="og:title" content="Inicio | Juan Pellicer">
+  <meta property="og:description" content="Conoce mi portfolio, mi trayectoria, mis proyectos y mis habilidades.">
+  <meta property="og:image" content="https://Fito144.github.io/img/og-image.jpg">
+  <meta property="og:url" content="https://Fito144.github.io/">
 
-    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon.png">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
 
-    <header>
-        <section class="identidad">
-        <img src="img/logo.svg"
-             alt=""
-             width="64"
-             height="64">
-        </section>
+<body class="pagina-inicio">
 
-        <h1>Juan Pellicer Garrido</h1>
-        <p>Estudiante de Ingeniería Matemática e Informática.</p>
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
 
-        <nav>
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="proyectos.html">Proyectos</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
-                <li><a href="sobre-mi.html">Sobre mí</a></li>
-            </ul>
-        </nav>
-    </header>
+  <header class="cabecera">
+    <div class="contenedor cabecera-interior">
 
-    <main>
+      <section class="identidad">
+        <img src="img/logo.svg" alt="" width="64" height="64">
 
-        <section id="sobre-mi">
-            <h2>Sobre mí</h2>
+        <div>
+          <h1>Juan Pellicer Garrido</h1>
+          <p>Estudiante de Ingeniería Matemática e Informática.</p>
+        </div>
+      </section>
 
-            <p>
-                Soy estudiante de Ingeniería Matemática e Informática y me interesa
-                la ciberseguridad y la IA.
-                Me gusta aprender nuevas tecnologías y resolver problemas.
-            </p>
+      <nav class="menu-principal" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="proyectos.html">Proyectos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="sobre-mi.html">Sobre mí</a></li>
+        </ul>
+      </nav>
 
-            <p>
-                Mi objetivo es mejorar mis habilidades y desarrollar
-                proyectos que me permitan crecer profesionalmente.
-                <strong>Mi motivación es seguir aprendiendo</strong>
-                y <em>mejorar cada día como desarrollador</em>.
-            </p>
+    </div>
+  </header>
 
-            <figure>
-                <img src="img/avatar.jpg" alt="Avatar personal de Juan Pellicer">
-                <figcaption>Mi avatar personal.</figcaption>
-            </figure>
-        </section>
+  <main class="contenedor" id="contenido" tabindex="-1">
 
-        <section id="habilidades">
-            <h2>Habilidades</h2>
+    <section id="sobre-mi" class="bloque presentacion">
+      <h2>Sobre mí</h2>
 
-            <dl>
-                <dt>HTML</dt>
-                <dd>Conozco la estructura básica de páginas web y las etiquetas semánticas.</dd>
+      <p>
+        Soy estudiante de Ingeniería Matemática e Informática y me interesa
+        la ciberseguridad y la IA.
+        Me gusta aprender nuevas tecnologías y resolver problemas.
+      </p>
 
-                <dt>CSS</dt>
-                <dd>Estoy aprendiendo a utilizar CSS para dar estilo a las páginas web, modificar colores, tamaños de texto y organizar los elementos.</dd>
+      <p>
+        Mi objetivo es mejorar mis habilidades y desarrollar
+        proyectos que me permitan crecer profesionalmente.
+        <strong>Mi motivación es seguir aprendiendo</strong>
+        y <em>mejorar cada día como desarrollador</em>.
+      </p>
 
-                <dt>Python</dt>
-                <dd>Conozco los fundamentos de la programación en Python, como las variables, las condiciones, los bucles y las funciones.</dd>
+      <figure class="avatar">
+        <img src="img/avatar.jpg" alt="Avatar personal de Juan Pellicer">
+        <figcaption>Mi avatar personal.</figcaption>
+      </figure>
+    </section>
 
-                <dt>Git</dt>
-                <dd>Estoy aprendiendo a utilizar Git para controlar versiones y colaborar en proyectos de desarrollo.</dd>
+    <section id="habilidades" class="bloque habilidades">
+      <h2>Habilidades</h2>
 
-                <dt>Java</dt>
-                <dd>Conozco los fundamentos de la programación en Java, como las variables, los tipos de datos, las estructuras condicionales y los bucles.</dd>
-            </dl>
-        </section>
+      <dl>
+        <dt>HTML</dt>
+        <dd>Conozco la estructura básica de páginas web y las etiquetas semánticas.</dd>
 
-        <section id="formacion">
-            <h2>Formación</h2>
+        <dt>CSS</dt>
+        <dd>Estoy aprendiendo a utilizar CSS para dar estilo a las páginas web, modificar colores, tamaños de texto y organizar los elementos.</dd>
 
-            <table>
-                <caption>Mi formación académica</caption>
+        <dt>Python</dt>
+        <dd>Conozco los fundamentos de la programación en Python, como las variables, las condiciones, los bucles y las funciones.</dd>
 
-                <thead>
-                    <tr>
-                        <th scope="col">Centro: </th>
-                        <th scope="col">Titulación</th>
-                        <th scope="col">Años</th>
-                    </tr>
-                </thead>
+        <dt>Git</dt>
+        <dd>Estoy aprendiendo a utilizar Git para controlar versiones y colaborar en proyectos de desarrollo.</dd>
 
-                <tbody>
-                    <tr>
-                        <th scope="row">Universidad Europea</th>
-                        <td>Ingeniería Matemática e Informática</td>
-                        <td>19</td>
-                    </tr>
-                </tbody>
+        <dt>Java</dt>
+        <dd>Conozco los fundamentos de la programación en Java, como las variables, los tipos de datos, las estructuras condicionales y los bucles.</dd>
+      </dl>
+    </section>
 
-                <tfoot>
-                    <tr>
-                        <td colspan="3">Formación actualmente en curso.</td>
-                    </tr>
-                </tfoot>
-            </table>
-        </section>
+    <section id="formacion" class="bloque">
+      <h2>Formación</h2>
 
-        <section id="proyectos-destacados">
-            <h2>Proyectos destacados</h2>
+      <table>
+        <caption>Mi formación académica</caption>
 
-            <article>
-                <h3>Nutrigym</h3>
+        <thead>
+          <tr>
+            <th scope="col">Centro:</th>
+            <th scope="col">Titulación</th>
+            <th scope="col">Años</th>
+          </tr>
+        </thead>
 
-                <figure>
-                    <img src="img/NutryGymIcono.ico" loading="lazy" alt="Captura del proyecto 1">
-                    <figcaption>Captura de Nutrigym.</figcaption>
-                </figure>
+        <tbody>
+          <tr>
+            <th scope="row">Universidad Europea</th>
+            <td>Ingeniería Matemática e Informática</td>
+            <td>19</td>
+          </tr>
+        </tbody>
 
-                <p>
-                    App para gimnasio que permite a los usuarios llevar un registro de su entrenamiento, así como recibir recomendaciones personalizadas. Aprendí a trabajar con bases de datos y a implementar funcionalidades de autenticación y autorización.
-                </p>
+        <tfoot>
+          <tr>
+            <td colspan="3">Formación actualmente en curso.</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
 
-                <a href="proyectos.html#universidad">Ver proyecto</a>
-            </article>
+    <section id="proyectos-destacados" class="proyectos">
+      <h2>Proyectos destacados</h2>
 
-            <article>
-                <h3>[???]</h3>
+      <article class="tarjeta-proyecto">
+        <h3>Nutrigym</h3>
 
-                <figure>
-                    <img src="img/proyecto-2.png" alt="Captura del proyecto 2">
-                    <figcaption>Captura de [???].</figcaption>
-                </figure>
-
-                <p>
-                    [???]
-                </p>
-
-                <a href="proyectos.html#proyecto-2">Ver proyecto</a>
-            </article>
-
-            <article>
-                <h3>[???]</h3>
-
-                <figure>
-                    <img src="img/proyecto-3.png" alt="Captura del proyecto 3">
-                    <figcaption>Captura de [???].</figcaption>
-                </figure>
-
-                <p>
-                    [???.]
-                </p>
-
-                <a href="proyectos.html#proyecto-3">Ver proyecto</a>
-            </article>
-        </section>
-
-    </main>
-
-    <aside>
-        <h2>Disponibilidad</h2>
+        <figure>
+          <img src="img/NutryGymIcono.ico" loading="lazy" alt="Captura del proyecto 1">
+          <figcaption>Captura de Nutrigym.</figcaption>
+        </figure>
 
         <p>
-            Disponible para prácticas desde
-            <time datetime="2026-10-28">28/10/2026</time>.
+          App para gimnasio que permite a los usuarios llevar un registro de su entrenamiento, así como recibir recomendaciones personalizadas. Aprendí a trabajar con bases de datos y a implementar funcionalidades de autenticación y autorización.
         </p>
 
-        <p>
-            Última actualización:
-            <time datetime="2026-10-28">28/10/2026</time>.
-        </p>
-    </aside>
+        <a class="btn" href="proyectos.html#universidad">Ver proyecto</a>
+      </article>
 
-    <footer>
+      <article class="tarjeta-proyecto">
+        <h3>[???]</h3>
+
+        <figure>
+          <img src="img/proyecto-2.png" alt="Captura del proyecto 2">
+          <figcaption>Captura de [???].</figcaption>
+        </figure>
+
+        <p>[???]</p>
+
+        <a class="btn" href="proyectos.html#proyecto-2">Ver proyecto</a>
+      </article>
+
+      <article class="tarjeta-proyecto">
+        <h3>[???]</h3>
+
+        <figure>
+          <img src="img/proyecto-3.png" alt="Captura del proyecto 3">
+          <figcaption>Captura de [???].</figcaption>
+        </figure>
+
+        <p>[???.]</p>
+
+        <a class="btn" href="proyectos.html#proyecto-3">Ver proyecto</a>
+      </article>
+
+    </section>
+
+  </main>
+
+  <aside class="contenedor disponibilidad">
+    <h2>Disponibilidad</h2>
+
+    <p>
+      Disponible para prácticas desde
+      <time datetime="2026-10-28">28/10/2026</time>.
+    </p>
+
+    <p>
+      Última actualización:
+      <time datetime="2026-10-28">28/10/2026</time>.
+    </p>
+  </aside>
+
+  <footer class="pie">
+    <div class="contenedor pie-interior">
+
+      <div>
         <address>
-            Email:
-            <a href="mailto:juanpelgar@gmail.com">juanpelgar@gmail.com</a>
+          Email:
+          <a href="mailto:juanpelgar@gmail.com">juanpelgar@gmail.com</a>
         </address>
 
         <p>
-            <a href="https://github.com/Fito144" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/Fito144" target="_blank" rel="noopener">GitHub</a>
         </p>
+      </div>
 
-        <small>
-            &copy; 2026 Juan Pellicer Garrido.
-            Todos los derechos reservados.
-        </small>
-    </footer>
+      <small>
+        &copy; 2026 Juan Pellicer Garrido.
+        Todos los derechos reservados.
+      </small>
+
+    </div>
+  </footer>
 
 </body>
 </html>
+
